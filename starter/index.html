@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>南站 · 矿井岔路</title><link rel="stylesheet" href="mine.css">
+<body><main><header><div class="brand"><i></i>南站 <em>/</em> 矿井岔路</div><div class="group"><label>种子 <input id="seed" type="number" min="0" max="999999" value="7"></label><button data-a="reset">正式重开</button><button data-a="new">新路线</button><button data-a="lesson">教学</button><button data-a="pause" id="pause">暂停 P</button><button id="audio">声效 关</button></div></header>
+<section class="layout"><article><div class="hud"><div><small id="mode"></small><h1 id="floor"></h1></div><div><small>生命值</small><b id="health"></b><div id="pips"></div></div><div><small>攻击 / 护甲</small><b id="stats"></b></div><div><small>行动 / 得分</small><b id="score"></b></div></div>
+<div id="field"><canvas width="768" height="450" id="gameCanvas"></canvas><div id="nodes"></div><div id="veil" hidden>已暂停　/　P 继续</div></div>
+<div class="legend"><span>◆ 当前位置</span><span>○ 可抵达</span><span>▥ 需钥匙</span><span>✦ 清敌后选遗物</span></div></article>
+<aside><small id="room"></small><h2 id="title"></h2><p id="note" role="status"></p><div id="actions"></div><div id="tip"></div><div id="items"></div></aside></section>
+<section class="bottom"><div><small>单段训练　/　正式通过后开放</small><div id="practice"></div></div><div id="record"></div><div><small>操作指南</small><p>0–7 移动　A 攻击　G 格挡　E 互动　Q / W 选遗物　Enter 确认</p></div></section>
+<details><summary>矿工手册 · 路线与计分</summary><p>沿亮线进相邻房间，每段先取钥匙，再通过任一守卫进入升降机。遇敌后必须清敌并选遗物。普通攻击先出手，击杀不受伤。格挡免伤，挡住重击还会反击 2 点。爆裂巢的重击有 12 点伤害。温泉只用一次，回复 4 点。每次清敌得段号 × 10 分，确认升降机得段号 × 50 分。正式局可提早撤离保分，三段后确认才算通关。记录仅在本页有效。</p></details></main>
+<script src="../engine/CCBoot.js"></script><script src="rules.js"></script><script src="scene.js"></script></body></html>

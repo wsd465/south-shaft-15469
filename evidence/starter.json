@@ -1,0 +1,3062 @@
+{
+  "target": "starter",
+  "bad": false,
+  "checks": [
+    {
+      "id": "engine",
+      "actual": true,
+      "expected": true,
+      "ok": true,
+      "step": 0
+    },
+    {
+      "id": "R1.lock",
+      "actual": [
+        "map",
+        3,
+        false,
+        false
+      ],
+      "expected": [
+        "fight",
+        1,
+        true,
+        true
+      ],
+      "ok": false,
+      "step": 4
+    },
+    {
+      "id": "R4.error",
+      "actual": false,
+      "expected": true,
+      "ok": false,
+      "step": 4
+    },
+    {
+      "id": "R4.clean",
+      "actual": [
+        false,
+        null,
+        "起始"
+      ],
+      "expected": [
+        true,
+        "",
+        "正式"
+      ],
+      "ok": false,
+      "step": 5
+    },
+    {
+      "id": "R5.freeze",
+      "actual": [
+        null,
+        false
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "ok": false,
+      "step": 7
+    },
+    {
+      "id": "R5.resume",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "ok": true,
+      "step": 9
+    },
+    {
+      "id": "R5.death",
+      "actual": [
+        "map",
+        12,
+        true
+      ],
+      "expected": [
+        "dead",
+        0,
+        true
+      ],
+      "ok": false,
+      "step": 13
+    },
+    {
+      "id": "R1.new",
+      "actual": [
+        7,
+        false
+      ],
+      "expected": [
+        8,
+        true
+      ],
+      "ok": false,
+      "step": 14
+    },
+    {
+      "id": "R5.restart",
+      "actual": [
+        true,
+        0,
+        12
+      ],
+      "expected": [
+        true,
+        0,
+        12
+      ],
+      "ok": true,
+      "step": 17
+    },
+    {
+      "id": "R6.closed",
+      "actual": [
+        4,
+        false,
+        false,
+        false
+      ],
+      "expected": [
+        4,
+        false,
+        true,
+        true
+      ],
+      "ok": false,
+      "step": 24
+    },
+    {
+      "id": "R6.open",
+      "actual": [
+        false,
+        6,
+        true
+      ],
+      "expected": [
+        true,
+        5,
+        false
+      ],
+      "ok": false,
+      "step": 27
+    },
+    {
+      "id": "R6.search",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "ok": true,
+      "step": 33
+    },
+    {
+      "id": "R3.stage1",
+      "actual": [
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        70
+      ],
+      "ok": false,
+      "step": 46
+    },
+    {
+      "id": "R3.stage2",
+      "actual": [
+        0,
+        1,
+        0
+      ],
+      "expected": [
+        2,
+        3,
+        210
+      ],
+      "ok": false,
+      "step": 58
+    },
+    {
+      "id": "R2.count",
+      "actual": 0,
+      "expected": 3,
+      "ok": false,
+      "step": 70
+    },
+    {
+      "id": "R1.win",
+      "actual": [
+        "map",
+        0,
+        8,
+        0,
+        0
+      ],
+      "expected": [
+        "won",
+        420,
+        36,
+        420,
+        3
+      ],
+      "ok": false,
+      "step": 70
+    },
+    {
+      "id": "R5.end",
+      "actual": true,
+      "expected": true,
+      "ok": true,
+      "step": 71
+    },
+    {
+      "id": "R3.train",
+      "actual": [
+        "map",
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        "trained",
+        420,
+        70,
+        3
+      ],
+      "ok": false,
+      "step": 84
+    },
+    {
+      "id": "R3.noSkip",
+      "actual": [
+        0,
+        1,
+        "起始",
+        false
+      ],
+      "expected": [
+        1,
+        2,
+        "正式",
+        true
+      ],
+      "ok": false,
+      "step": 111
+    },
+    {
+      "id": "R3.retire",
+      "actual": [
+        "map",
+        0,
+        0
+      ],
+      "expected": [
+        "retired",
+        70,
+        1
+      ],
+      "ok": false,
+      "step": 124
+    }
+  ],
+  "trace": [
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "点击相邻房间，开始制作你的地牢。"
+    },
+    {
+      "a": "lesson",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 3,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pause",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pause",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:2",
+      "level": 1,
+      "pos": 2,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 2,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 2,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "new",
+      "level": 1,
+      "pos": 2,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "seed:7",
+      "level": 1,
+      "pos": 2,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:2",
+      "level": 1,
+      "pos": 2,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "guard",
+      "level": 1,
+      "pos": 2,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 2,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 2,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:4",
+      "level": 1,
+      "pos": 4,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 4,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:6",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:5",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "seed:0",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "seed:1",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "seed:7",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "seed:8",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "seed:137",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "seed:999999",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "seed:7",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:5",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:7",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "confirm",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:2",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:1",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:4",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:6",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 5,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 5,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 5,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 6,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 5,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:7",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 6,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "confirm",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 6,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 6,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 6,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 6,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 6,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 6,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 6,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:5",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 7,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 7,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 7,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 7,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:7",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 8,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "confirm",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 8,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "confirm",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 8,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "train:1",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 8,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 8,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 8,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 8,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 8,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 8,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 8,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:5",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 9,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 9,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 9,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 9,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:7",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 10,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "confirm",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 10,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "点击相邻房间，开始制作你的地牢。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "点击相邻房间，开始制作你的地牢。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 3,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 3,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:5",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:7",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "confirm",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 3,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 3,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:5",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:7",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "confirm",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "train:3",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 3,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 3,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:5",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 3,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "go:7",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    },
+    {
+      "a": "leave",
+      "level": 1,
+      "pos": 7,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 4,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "起始",
+      "msg": "起始工程：此动作留给解题者实现。"
+    }
+  ],
+  "edges": [
+    {
+      "seed": 7,
+      "level": 1,
+      "mode": "起始",
+      "hp": 12,
+      "atk": 3,
+      "shield": 0,
+      "score": 0,
+      "best": 0,
+      "passed": 0,
+      "key": false,
+      "turn": 2,
+      "bag": [],
+      "draws": [],
+      "loot": 7,
+      "pos": 4,
+      "phase": "map",
+      "msg": "起始工程：此动作留给解题者实现。",
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "rooms": [
+        {
+          "kind": "入口",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "岩蛛",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "爆裂巢",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "黄铜钥匙",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "温泉",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "铁甲卫",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": true
+        },
+        {
+          "kind": "巡逻卫",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": true
+        },
+        {
+          "kind": "升降机",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "level": 1,
+      "mode": "起始",
+      "hp": 12,
+      "atk": 3,
+      "shield": 0,
+      "score": 0,
+      "best": 0,
+      "passed": 0,
+      "key": false,
+      "turn": 3,
+      "bag": [],
+      "draws": [],
+      "loot": 7,
+      "pos": 6,
+      "phase": "map",
+      "msg": "起始工程：此动作留给解题者实现。",
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "rooms": [
+        {
+          "kind": "入口",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "岩蛛",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "爆裂巢",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "黄铜钥匙",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "温泉",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "铁甲卫",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": true
+        },
+        {
+          "kind": "巡逻卫",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": true
+        },
+        {
+          "kind": "升降机",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "level": 1,
+      "mode": "起始",
+      "hp": 12,
+      "atk": 3,
+      "shield": 0,
+      "score": 0,
+      "best": 0,
+      "passed": 0,
+      "key": false,
+      "turn": 3,
+      "bag": [],
+      "draws": [],
+      "loot": 7,
+      "pos": 6,
+      "phase": "map",
+      "msg": "起始工程：此动作留给解题者实现。",
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "rooms": [
+        {
+          "kind": "入口",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "岩蛛",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "爆裂巢",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "黄铜钥匙",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "温泉",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "铁甲卫",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": true
+        },
+        {
+          "kind": "巡逻卫",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": true
+        },
+        {
+          "kind": "升降机",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "level": 1,
+      "mode": "起始",
+      "hp": 12,
+      "atk": 3,
+      "shield": 0,
+      "score": 0,
+      "best": 0,
+      "passed": 0,
+      "key": false,
+      "turn": 3,
+      "bag": [],
+      "draws": [],
+      "loot": 7,
+      "pos": 6,
+      "phase": "map",
+      "msg": "起始工程：此动作留给解题者实现。",
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "rooms": [
+        {
+          "kind": "入口",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "岩蛛",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "爆裂巢",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "黄铜钥匙",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "温泉",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "铁甲卫",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": true
+        },
+        {
+          "kind": "巡逻卫",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": true
+        },
+        {
+          "kind": "升降机",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "level": 1,
+      "mode": "起始",
+      "hp": 12,
+      "atk": 3,
+      "shield": 0,
+      "score": 0,
+      "best": 0,
+      "passed": 0,
+      "key": false,
+      "turn": 3,
+      "bag": [],
+      "draws": [],
+      "loot": 7,
+      "pos": 6,
+      "phase": "map",
+      "msg": "起始工程：此动作留给解题者实现。",
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "rooms": [
+        {
+          "kind": "入口",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "岩蛛",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "爆裂巢",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "黄铜钥匙",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "温泉",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": false
+        },
+        {
+          "kind": "铁甲卫",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": true
+        },
+        {
+          "kind": "巡逻卫",
+          "hp": 0,
+          "seen": true,
+          "used": false,
+          "locked": true
+        },
+        {
+          "kind": "升降机",
+          "hp": 0,
+          "seen": false,
+          "used": false,
+          "locked": false
+        }
+      ]
+    }
+  ],
+  "dead": {
+    "seed": 7,
+    "level": 1,
+    "mode": "起始",
+    "hp": 12,
+    "atk": 3,
+    "shield": 0,
+    "score": 0,
+    "best": 0,
+    "passed": 0,
+    "key": false,
+    "turn": 1,
+    "bag": [],
+    "draws": [],
+    "loot": 7,
+    "pos": 2,
+    "phase": "map",
+    "msg": "起始工程：此动作留给解题者实现。",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "rooms": [
+      {
+        "kind": "入口",
+        "hp": 0,
+        "seen": true,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "岩蛛",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "爆裂巢",
+        "hp": 0,
+        "seen": true,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "黄铜钥匙",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "温泉",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "铁甲卫",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": true
+      },
+      {
+        "kind": "巡逻卫",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": true
+      },
+      {
+        "kind": "升降机",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      }
+    ]
+  },
+  "base": {
+    "seed": 7,
+    "level": 1,
+    "mode": "起始",
+    "hp": 12,
+    "atk": 3,
+    "shield": 0,
+    "score": 0,
+    "best": 0,
+    "passed": 0,
+    "key": false,
+    "turn": 0,
+    "bag": [],
+    "draws": [],
+    "loot": 7,
+    "pos": 0,
+    "phase": "map",
+    "msg": "点击相邻房间，开始制作你的地牢。",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "rooms": [
+      {
+        "kind": "入口",
+        "hp": 0,
+        "seen": true,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "岩蛛",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "爆裂巢",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "黄铜钥匙",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "温泉",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "铁甲卫",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": true
+      },
+      {
+        "kind": "巡逻卫",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": true
+      },
+      {
+        "kind": "升降机",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      }
+    ]
+  },
+  "after": {
+    "seed": 7,
+    "level": 1,
+    "mode": "起始",
+    "hp": 12,
+    "atk": 3,
+    "shield": 0,
+    "score": 0,
+    "best": 0,
+    "passed": 0,
+    "key": false,
+    "turn": 0,
+    "bag": [],
+    "draws": [],
+    "loot": 7,
+    "pos": 0,
+    "phase": "map",
+    "msg": "起始工程：此动作留给解题者实现。",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "rooms": [
+      {
+        "kind": "入口",
+        "hp": 0,
+        "seen": true,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "岩蛛",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "爆裂巢",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "黄铜钥匙",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "温泉",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      },
+      {
+        "kind": "铁甲卫",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": true
+      },
+      {
+        "kind": "巡逻卫",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": true
+      },
+      {
+        "kind": "升降机",
+        "hp": 0,
+        "seen": false,
+        "used": false,
+        "locked": false
+      }
+    ]
+  }
+}

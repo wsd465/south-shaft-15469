@@ -1,0 +1,290 @@
+[
+  {
+    "key": "1",
+    "phase": "fight",
+    "turn": 1,
+    "level": 1,
+    "hp": 12,
+    "score": 0
+  },
+  {
+    "key": "a",
+    "phase": "fight",
+    "turn": 2,
+    "level": 1,
+    "hp": 10,
+    "score": 0
+  },
+  {
+    "key": "a",
+    "phase": "loot",
+    "turn": 3,
+    "level": 1,
+    "hp": 10,
+    "score": 10
+  },
+  {
+    "key": "q",
+    "phase": "map",
+    "turn": 4,
+    "level": 1,
+    "hp": 10,
+    "score": 10
+  },
+  {
+    "key": "3",
+    "phase": "event",
+    "turn": 5,
+    "level": 1,
+    "hp": 10,
+    "score": 10
+  },
+  {
+    "key": "e",
+    "phase": "map",
+    "turn": 6,
+    "level": 1,
+    "hp": 10,
+    "score": 10
+  },
+  {
+    "key": "5",
+    "phase": "fight",
+    "turn": 7,
+    "level": 1,
+    "hp": 10,
+    "score": 10
+  },
+  {
+    "key": "a",
+    "phase": "fight",
+    "turn": 8,
+    "level": 1,
+    "hp": 8,
+    "score": 10
+  },
+  {
+    "key": "a",
+    "phase": "loot",
+    "turn": 9,
+    "level": 1,
+    "hp": 8,
+    "score": 20
+  },
+  {
+    "key": "q",
+    "phase": "map",
+    "turn": 10,
+    "level": 1,
+    "hp": 8,
+    "score": 20
+  },
+  {
+    "key": "7",
+    "phase": "exit",
+    "turn": 11,
+    "level": 1,
+    "hp": 8,
+    "score": 20
+  },
+  {
+    "key": "!",
+    "phase": "map",
+    "turn": 12,
+    "level": 2,
+    "hp": 8,
+    "score": 70
+  },
+  {
+    "key": "2",
+    "phase": "fight",
+    "turn": 13,
+    "level": 2,
+    "hp": 8,
+    "score": 70
+  },
+  {
+    "key": "a",
+    "phase": "fight",
+    "turn": 14,
+    "level": 2,
+    "hp": 6,
+    "score": 70
+  },
+  {
+    "key": "a",
+    "phase": "loot",
+    "turn": 15,
+    "level": 2,
+    "hp": 6,
+    "score": 90
+  },
+  {
+    "key": "w",
+    "phase": "map",
+    "turn": 16,
+    "level": 2,
+    "hp": 6,
+    "score": 90
+  },
+  {
+    "key": "4",
+    "phase": "event",
+    "turn": 17,
+    "level": 2,
+    "hp": 6,
+    "score": 90
+  },
+  {
+    "key": "e",
+    "phase": "map",
+    "turn": 18,
+    "level": 2,
+    "hp": 6,
+    "score": 90
+  },
+  {
+    "key": "6",
+    "phase": "fight",
+    "turn": 19,
+    "level": 2,
+    "hp": 6,
+    "score": 90
+  },
+  {
+    "key": "a",
+    "phase": "fight",
+    "turn": 20,
+    "level": 2,
+    "hp": 4,
+    "score": 90
+  },
+  {
+    "key": "a",
+    "phase": "loot",
+    "turn": 21,
+    "level": 2,
+    "hp": 4,
+    "score": 110
+  },
+  {
+    "key": "q",
+    "phase": "map",
+    "turn": 22,
+    "level": 2,
+    "hp": 9,
+    "score": 110
+  },
+  {
+    "key": "7",
+    "phase": "exit",
+    "turn": 23,
+    "level": 2,
+    "hp": 9,
+    "score": 110
+  },
+  {
+    "key": "!",
+    "phase": "map",
+    "turn": 24,
+    "level": 3,
+    "hp": 9,
+    "score": 210
+  },
+  {
+    "key": "1",
+    "phase": "fight",
+    "turn": 25,
+    "level": 3,
+    "hp": 9,
+    "score": 210
+  },
+  {
+    "key": "a",
+    "phase": "fight",
+    "turn": 26,
+    "level": 3,
+    "hp": 6,
+    "score": 210
+  },
+  {
+    "key": "a",
+    "phase": "loot",
+    "turn": 27,
+    "level": 3,
+    "hp": 6,
+    "score": 240
+  },
+  {
+    "key": "q",
+    "phase": "map",
+    "turn": 28,
+    "level": 3,
+    "hp": 6,
+    "score": 240
+  },
+  {
+    "key": "3",
+    "phase": "event",
+    "turn": 29,
+    "level": 3,
+    "hp": 6,
+    "score": 240
+  },
+  {
+    "key": "e",
+    "phase": "map",
+    "turn": 30,
+    "level": 3,
+    "hp": 6,
+    "score": 240
+  },
+  {
+    "key": "5",
+    "phase": "fight",
+    "turn": 31,
+    "level": 3,
+    "hp": 6,
+    "score": 240
+  },
+  {
+    "key": "a",
+    "phase": "fight",
+    "turn": 32,
+    "level": 3,
+    "hp": 4,
+    "score": 240
+  },
+  {
+    "key": "a",
+    "phase": "loot",
+    "turn": 33,
+    "level": 3,
+    "hp": 4,
+    "score": 270
+  },
+  {
+    "key": "q",
+    "phase": "map",
+    "turn": 34,
+    "level": 3,
+    "hp": 9,
+    "score": 270
+  },
+  {
+    "key": "7",
+    "phase": "exit",
+    "turn": 35,
+    "level": 3,
+    "hp": 9,
+    "score": 270
+  },
+  {
+    "key": "!",
+    "phase": "won",
+    "turn": 36,
+    "level": 3,
+    "hp": 9,
+    "score": 420
+  }
+]

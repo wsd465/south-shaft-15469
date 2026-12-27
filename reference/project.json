@@ -1,0 +1,14 @@
+{
+  "debugMode": 1,
+  "noCache": false,
+  "showFPS": false,
+  "frameRate": 60,
+  "id": "gameCanvas",
+  "renderMode": 1,
+  "engineDir": "../engine",
+  "modules": [
+    "core",
+    "shape-nodes"
+  ],
+  "jsList": []
+}

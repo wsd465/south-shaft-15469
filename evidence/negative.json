@@ -1,0 +1,3295 @@
+{
+  "target": "reference",
+  "bad": true,
+  "checks": [
+    {
+      "id": "engine",
+      "actual": true,
+      "expected": true,
+      "ok": true,
+      "step": 0
+    },
+    {
+      "id": "R1.lock",
+      "actual": [
+        "fight",
+        1,
+        true,
+        true
+      ],
+      "expected": [
+        "fight",
+        1,
+        true,
+        true
+      ],
+      "ok": true,
+      "step": 4
+    },
+    {
+      "id": "R4.error",
+      "actual": true,
+      "expected": true,
+      "ok": true,
+      "step": 4
+    },
+    {
+      "id": "R4.clean",
+      "actual": [
+        true,
+        "",
+        "正式"
+      ],
+      "expected": [
+        true,
+        "",
+        "正式"
+      ],
+      "ok": true,
+      "step": 5
+    },
+    {
+      "id": "R5.freeze",
+      "actual": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "ok": true,
+      "step": 7
+    },
+    {
+      "id": "R5.resume",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "ok": true,
+      "step": 9
+    },
+    {
+      "id": "R5.death",
+      "actual": [
+        "dead",
+        0,
+        true
+      ],
+      "expected": [
+        "dead",
+        0,
+        true
+      ],
+      "ok": true,
+      "step": 13
+    },
+    {
+      "id": "R1.new",
+      "actual": [
+        8,
+        true
+      ],
+      "expected": [
+        8,
+        true
+      ],
+      "ok": true,
+      "step": 14
+    },
+    {
+      "id": "R5.restart",
+      "actual": [
+        true,
+        0,
+        12
+      ],
+      "expected": [
+        true,
+        0,
+        12
+      ],
+      "ok": true,
+      "step": 17
+    },
+    {
+      "id": "R6.closed",
+      "actual": [
+        4,
+        false,
+        true,
+        true
+      ],
+      "expected": [
+        4,
+        false,
+        true,
+        true
+      ],
+      "ok": true,
+      "step": 24
+    },
+    {
+      "id": "R6.open",
+      "actual": [
+        true,
+        5,
+        false
+      ],
+      "expected": [
+        true,
+        5,
+        false
+      ],
+      "ok": true,
+      "step": 27
+    },
+    {
+      "id": "R6.search",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "ok": true,
+      "step": 33
+    },
+    {
+      "id": "R2.draw1",
+      "actual": 6,
+      "expected": 6,
+      "ok": true,
+      "step": 37
+    },
+    {
+      "id": "R2.draw2",
+      "actual": 1,
+      "expected": 2,
+      "ok": false,
+      "step": 43
+    },
+    {
+      "id": "R3.stage1",
+      "actual": [
+        1,
+        2,
+        70
+      ],
+      "expected": [
+        1,
+        2,
+        70
+      ],
+      "ok": true,
+      "step": 46
+    },
+    {
+      "id": "R2.draw3",
+      "actual": 8,
+      "expected": 8,
+      "ok": true,
+      "step": 49
+    },
+    {
+      "id": "R3.stage2",
+      "actual": [
+        2,
+        3,
+        210
+      ],
+      "expected": [
+        2,
+        3,
+        210
+      ],
+      "ok": true,
+      "step": 58
+    },
+    {
+      "id": "R2.count",
+      "actual": 3,
+      "expected": 3,
+      "ok": true,
+      "step": 70
+    },
+    {
+      "id": "R1.win",
+      "actual": [
+        "won",
+        420,
+        36,
+        420,
+        3
+      ],
+      "expected": [
+        "won",
+        420,
+        36,
+        420,
+        3
+      ],
+      "ok": true,
+      "step": 70
+    },
+    {
+      "id": "R5.end",
+      "actual": true,
+      "expected": true,
+      "ok": true,
+      "step": 71
+    },
+    {
+      "id": "R3.train",
+      "actual": [
+        "trained",
+        420,
+        70,
+        3
+      ],
+      "expected": [
+        "trained",
+        420,
+        70,
+        3
+      ],
+      "ok": true,
+      "step": 84
+    },
+    {
+      "id": "R3.noSkip",
+      "actual": [
+        1,
+        2,
+        "正式",
+        true
+      ],
+      "expected": [
+        1,
+        2,
+        "正式",
+        true
+      ],
+      "ok": true,
+      "step": 111
+    },
+    {
+      "id": "R3.retire",
+      "actual": [
+        "retired",
+        70,
+        1
+      ],
+      "expected": [
+        "retired",
+        70,
+        1
+      ],
+      "ok": true,
+      "step": 124
+    }
+  ],
+  "trace": [
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "lesson",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "教学",
+      "msg": "第一步 · 点 1 号房，观察敌人意图。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "教学",
+      "msg": "观察下次伤害。重击时格挡会反击，之后自行探索。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "教学",
+      "msg": "门已锁：先清敌并领取遗物，或处理当前事件。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "pause",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "pause",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "遭遇岩蛛，清敌前无法离开。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "go:2",
+      "level": 1,
+      "pos": 2,
+      "phase": "fight",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "遭遇爆裂巢，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 2,
+      "phase": "dead",
+      "hp": 0,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "阵亡 · 伤害超过剩余生命。重试同图或改走新路线。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 2,
+      "phase": "dead",
+      "hp": 0,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "阵亡 · 伤害超过剩余生命。重试同图或改走新路线。"
+    },
+    {
+      "a": "new",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 8,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "seed:7",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "go:2",
+      "level": 1,
+      "pos": 2,
+      "phase": "fight",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "遭遇爆裂巢，清敌前无法离开。"
+    },
+    {
+      "a": "guard",
+      "level": 1,
+      "pos": 2,
+      "phase": "fight",
+      "hp": 12,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "格挡成功。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 2,
+      "phase": "loot",
+      "hp": 12,
+      "score": 10,
+      "turn": 3,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 2,
+      "phase": "map",
+      "hp": 12,
+      "score": 10,
+      "turn": 4,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "获得磨石。矿道已开放。"
+    },
+    {
+      "a": "go:4",
+      "level": 1,
+      "pos": 4,
+      "phase": "event",
+      "hp": 12,
+      "score": 10,
+      "turn": 5,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "发现温泉，按 E 互动。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 4,
+      "phase": "map",
+      "hp": 12,
+      "score": 10,
+      "turn": 6,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "温泉恢复至 12 生命。"
+    },
+    {
+      "a": "go:6",
+      "level": 1,
+      "pos": 4,
+      "phase": "map",
+      "hp": 12,
+      "score": 10,
+      "turn": 6,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "闸门未开：先取黄铜钥匙。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 3,
+      "phase": "event",
+      "hp": 12,
+      "score": 10,
+      "turn": 7,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "发现黄铜钥匙，按 E 互动。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 3,
+      "phase": "map",
+      "hp": 12,
+      "score": 10,
+      "turn": 8,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "取得黄铜钥匙。可开两道闸门。"
+    },
+    {
+      "a": "go:5",
+      "level": 1,
+      "pos": 5,
+      "phase": "fight",
+      "hp": 12,
+      "score": 10,
+      "turn": 9,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "遭遇巡逻卫，清敌前无法离开。"
+    },
+    {
+      "a": "seed:0",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 0,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "seed:1",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 1,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "seed:7",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "seed:8",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 8,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "seed:137",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 9,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "seed:999999",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 15,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "seed:7",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "遭遇岩蛛，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 10,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "挥镐命中，损失 2 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "loot",
+      "hp": 10,
+      "score": 10,
+      "turn": 3,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 10,
+      "score": 10,
+      "turn": 4,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "获得磨石。矿道已开放。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 3,
+      "phase": "event",
+      "hp": 10,
+      "score": 10,
+      "turn": 5,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "发现黄铜钥匙，按 E 互动。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 3,
+      "phase": "map",
+      "hp": 10,
+      "score": 10,
+      "turn": 6,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "取得黄铜钥匙。可开两道闸门。"
+    },
+    {
+      "a": "go:5",
+      "level": 1,
+      "pos": 5,
+      "phase": "fight",
+      "hp": 10,
+      "score": 10,
+      "turn": 7,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "遭遇巡逻卫，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "fight",
+      "hp": 8,
+      "score": 10,
+      "turn": 8,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "挥镐命中，损失 2 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "loot",
+      "hp": 8,
+      "score": 20,
+      "turn": 9,
+      "loot": 1,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 8,
+      "score": 20,
+      "turn": 10,
+      "loot": 1,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "获得护甲。矿道已开放。"
+    },
+    {
+      "a": "go:7",
+      "level": 1,
+      "pos": 7,
+      "phase": "exit",
+      "hp": 8,
+      "score": 20,
+      "turn": 11,
+      "loot": 1,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "已抵达升降机，请确认行程。"
+    },
+    {
+      "a": "confirm",
+      "level": 2,
+      "pos": 0,
+      "phase": "map",
+      "hp": 8,
+      "score": 70,
+      "turn": 12,
+      "loot": 1,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "进入下一段，生命与遗物保留。"
+    },
+    {
+      "a": "go:2",
+      "level": 2,
+      "pos": 2,
+      "phase": "fight",
+      "hp": 8,
+      "score": 70,
+      "turn": 13,
+      "loot": 1,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "遭遇岩蛛，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 2,
+      "pos": 2,
+      "phase": "fight",
+      "hp": 6,
+      "score": 70,
+      "turn": 14,
+      "loot": 1,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "挥镐命中，损失 2 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 2,
+      "pos": 2,
+      "phase": "loot",
+      "hp": 6,
+      "score": 90,
+      "turn": 15,
+      "loot": 8,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:1",
+      "level": 2,
+      "pos": 2,
+      "phase": "map",
+      "hp": 6,
+      "score": 90,
+      "turn": 16,
+      "loot": 8,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "获得磨石。矿道已开放。"
+    },
+    {
+      "a": "go:4",
+      "level": 2,
+      "pos": 4,
+      "phase": "event",
+      "hp": 6,
+      "score": 90,
+      "turn": 17,
+      "loot": 8,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "发现黄铜钥匙，按 E 互动。"
+    },
+    {
+      "a": "use",
+      "level": 2,
+      "pos": 4,
+      "phase": "map",
+      "hp": 6,
+      "score": 90,
+      "turn": 18,
+      "loot": 8,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "取得黄铜钥匙。可开两道闸门。"
+    },
+    {
+      "a": "go:6",
+      "level": 2,
+      "pos": 6,
+      "phase": "fight",
+      "hp": 6,
+      "score": 90,
+      "turn": 19,
+      "loot": 8,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "遭遇巡逻卫，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 2,
+      "pos": 6,
+      "phase": "fight",
+      "hp": 4,
+      "score": 90,
+      "turn": 20,
+      "loot": 8,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "挥镐命中，损失 2 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 2,
+      "pos": 6,
+      "phase": "loot",
+      "hp": 4,
+      "score": 110,
+      "turn": 21,
+      "loot": 11,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 2,
+      "pos": 6,
+      "phase": "map",
+      "hp": 9,
+      "score": 110,
+      "turn": 22,
+      "loot": 11,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "获得绷带。矿道已开放。"
+    },
+    {
+      "a": "go:7",
+      "level": 2,
+      "pos": 7,
+      "phase": "exit",
+      "hp": 9,
+      "score": 110,
+      "turn": 23,
+      "loot": 11,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "已抵达升降机，请确认行程。"
+    },
+    {
+      "a": "confirm",
+      "level": 3,
+      "pos": 0,
+      "phase": "map",
+      "hp": 9,
+      "score": 210,
+      "turn": 24,
+      "loot": 11,
+      "passed": 2,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "进入下一段，生命与遗物保留。"
+    },
+    {
+      "a": "go:1",
+      "level": 3,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 9,
+      "score": 210,
+      "turn": 25,
+      "loot": 11,
+      "passed": 2,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "遭遇岩蛛，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 3,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 6,
+      "score": 210,
+      "turn": 26,
+      "loot": 11,
+      "passed": 2,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "挥镐命中，损失 3 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 3,
+      "pos": 1,
+      "phase": "loot",
+      "hp": 6,
+      "score": 240,
+      "turn": 27,
+      "loot": 10,
+      "passed": 2,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 3,
+      "pos": 1,
+      "phase": "map",
+      "hp": 6,
+      "score": 240,
+      "turn": 28,
+      "loot": 10,
+      "passed": 2,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "获得护甲。矿道已开放。"
+    },
+    {
+      "a": "go:3",
+      "level": 3,
+      "pos": 3,
+      "phase": "event",
+      "hp": 6,
+      "score": 240,
+      "turn": 29,
+      "loot": 10,
+      "passed": 2,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "发现黄铜钥匙，按 E 互动。"
+    },
+    {
+      "a": "use",
+      "level": 3,
+      "pos": 3,
+      "phase": "map",
+      "hp": 6,
+      "score": 240,
+      "turn": 30,
+      "loot": 10,
+      "passed": 2,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "取得黄铜钥匙。可开两道闸门。"
+    },
+    {
+      "a": "go:5",
+      "level": 3,
+      "pos": 5,
+      "phase": "fight",
+      "hp": 6,
+      "score": 240,
+      "turn": 31,
+      "loot": 10,
+      "passed": 2,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "遭遇巡逻卫，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 3,
+      "pos": 5,
+      "phase": "fight",
+      "hp": 4,
+      "score": 240,
+      "turn": 32,
+      "loot": 10,
+      "passed": 2,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "挥镐命中，损失 2 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 3,
+      "pos": 5,
+      "phase": "loot",
+      "hp": 4,
+      "score": 270,
+      "turn": 33,
+      "loot": 5,
+      "passed": 2,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 3,
+      "pos": 5,
+      "phase": "map",
+      "hp": 9,
+      "score": 270,
+      "turn": 34,
+      "loot": 5,
+      "passed": 2,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "获得绷带。矿道已开放。"
+    },
+    {
+      "a": "go:7",
+      "level": 3,
+      "pos": 7,
+      "phase": "exit",
+      "hp": 9,
+      "score": 270,
+      "turn": 35,
+      "loot": 5,
+      "passed": 2,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "已抵达升降机，请确认行程。"
+    },
+    {
+      "a": "confirm",
+      "level": 3,
+      "pos": 7,
+      "phase": "won",
+      "hp": 9,
+      "score": 420,
+      "turn": 36,
+      "loot": 5,
+      "passed": 3,
+      "best": 420,
+      "key": true,
+      "mode": "正式",
+      "msg": "三段贯通 · 成功回到南站。"
+    },
+    {
+      "a": "confirm",
+      "level": 3,
+      "pos": 7,
+      "phase": "won",
+      "hp": 9,
+      "score": 420,
+      "turn": 36,
+      "loot": 5,
+      "passed": 3,
+      "best": 420,
+      "key": true,
+      "mode": "正式",
+      "msg": "三段贯通 · 成功回到南站。"
+    },
+    {
+      "a": "train:1",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 3,
+      "best": 420,
+      "key": false,
+      "mode": "训练",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 3,
+      "best": 420,
+      "key": false,
+      "mode": "训练",
+      "msg": "遭遇岩蛛，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 10,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 3,
+      "best": 420,
+      "key": false,
+      "mode": "训练",
+      "msg": "挥镐命中，损失 2 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "loot",
+      "hp": 10,
+      "score": 10,
+      "turn": 3,
+      "loot": 6,
+      "passed": 3,
+      "best": 420,
+      "key": false,
+      "mode": "训练",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 10,
+      "score": 10,
+      "turn": 4,
+      "loot": 6,
+      "passed": 3,
+      "best": 420,
+      "key": false,
+      "mode": "训练",
+      "msg": "获得磨石。矿道已开放。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 3,
+      "phase": "event",
+      "hp": 10,
+      "score": 10,
+      "turn": 5,
+      "loot": 6,
+      "passed": 3,
+      "best": 420,
+      "key": false,
+      "mode": "训练",
+      "msg": "发现黄铜钥匙，按 E 互动。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 3,
+      "phase": "map",
+      "hp": 10,
+      "score": 10,
+      "turn": 6,
+      "loot": 6,
+      "passed": 3,
+      "best": 420,
+      "key": true,
+      "mode": "训练",
+      "msg": "取得黄铜钥匙。可开两道闸门。"
+    },
+    {
+      "a": "go:5",
+      "level": 1,
+      "pos": 5,
+      "phase": "fight",
+      "hp": 10,
+      "score": 10,
+      "turn": 7,
+      "loot": 6,
+      "passed": 3,
+      "best": 420,
+      "key": true,
+      "mode": "训练",
+      "msg": "遭遇巡逻卫，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "fight",
+      "hp": 8,
+      "score": 10,
+      "turn": 8,
+      "loot": 6,
+      "passed": 3,
+      "best": 420,
+      "key": true,
+      "mode": "训练",
+      "msg": "挥镐命中，损失 2 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "loot",
+      "hp": 8,
+      "score": 20,
+      "turn": 9,
+      "loot": 1,
+      "passed": 3,
+      "best": 420,
+      "key": true,
+      "mode": "训练",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 8,
+      "score": 20,
+      "turn": 10,
+      "loot": 1,
+      "passed": 3,
+      "best": 420,
+      "key": true,
+      "mode": "训练",
+      "msg": "获得护甲。矿道已开放。"
+    },
+    {
+      "a": "go:7",
+      "level": 1,
+      "pos": 7,
+      "phase": "exit",
+      "hp": 8,
+      "score": 20,
+      "turn": 11,
+      "loot": 1,
+      "passed": 3,
+      "best": 420,
+      "key": true,
+      "mode": "训练",
+      "msg": "已抵达升降机，请确认行程。"
+    },
+    {
+      "a": "confirm",
+      "level": 1,
+      "pos": 7,
+      "phase": "trained",
+      "hp": 8,
+      "score": 70,
+      "turn": 12,
+      "loot": 1,
+      "passed": 3,
+      "best": 420,
+      "key": true,
+      "mode": "训练",
+      "msg": "本段训练结束，不计入正式纪录。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "遭遇岩蛛，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 10,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "挥镐命中，损失 2 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "loot",
+      "hp": 10,
+      "score": 10,
+      "turn": 3,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 10,
+      "score": 10,
+      "turn": 4,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "获得磨石。矿道已开放。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 3,
+      "phase": "event",
+      "hp": 10,
+      "score": 10,
+      "turn": 5,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "发现黄铜钥匙，按 E 互动。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 3,
+      "phase": "map",
+      "hp": 10,
+      "score": 10,
+      "turn": 6,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "取得黄铜钥匙。可开两道闸门。"
+    },
+    {
+      "a": "go:5",
+      "level": 1,
+      "pos": 5,
+      "phase": "fight",
+      "hp": 10,
+      "score": 10,
+      "turn": 7,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "遭遇巡逻卫，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "fight",
+      "hp": 8,
+      "score": 10,
+      "turn": 8,
+      "loot": 6,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "挥镐命中，损失 2 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "loot",
+      "hp": 8,
+      "score": 20,
+      "turn": 9,
+      "loot": 1,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 8,
+      "score": 20,
+      "turn": 10,
+      "loot": 1,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "获得护甲。矿道已开放。"
+    },
+    {
+      "a": "go:7",
+      "level": 1,
+      "pos": 7,
+      "phase": "exit",
+      "hp": 8,
+      "score": 20,
+      "turn": 11,
+      "loot": 1,
+      "passed": 0,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "已抵达升降机，请确认行程。"
+    },
+    {
+      "a": "confirm",
+      "level": 2,
+      "pos": 0,
+      "phase": "map",
+      "hp": 8,
+      "score": 70,
+      "turn": 12,
+      "loot": 1,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "进入下一段，生命与遗物保留。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "遭遇岩蛛，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 10,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "挥镐命中，损失 2 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "loot",
+      "hp": 10,
+      "score": 10,
+      "turn": 3,
+      "loot": 6,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 10,
+      "score": 10,
+      "turn": 4,
+      "loot": 6,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "获得磨石。矿道已开放。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 3,
+      "phase": "event",
+      "hp": 10,
+      "score": 10,
+      "turn": 5,
+      "loot": 6,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "发现黄铜钥匙，按 E 互动。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 3,
+      "phase": "map",
+      "hp": 10,
+      "score": 10,
+      "turn": 6,
+      "loot": 6,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "取得黄铜钥匙。可开两道闸门。"
+    },
+    {
+      "a": "go:5",
+      "level": 1,
+      "pos": 5,
+      "phase": "fight",
+      "hp": 10,
+      "score": 10,
+      "turn": 7,
+      "loot": 6,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "遭遇巡逻卫，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "fight",
+      "hp": 8,
+      "score": 10,
+      "turn": 8,
+      "loot": 6,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "挥镐命中，损失 2 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "loot",
+      "hp": 8,
+      "score": 20,
+      "turn": 9,
+      "loot": 1,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 8,
+      "score": 20,
+      "turn": 10,
+      "loot": 1,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "获得护甲。矿道已开放。"
+    },
+    {
+      "a": "go:7",
+      "level": 1,
+      "pos": 7,
+      "phase": "exit",
+      "hp": 8,
+      "score": 20,
+      "turn": 11,
+      "loot": 1,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "已抵达升降机，请确认行程。"
+    },
+    {
+      "a": "confirm",
+      "level": 2,
+      "pos": 0,
+      "phase": "map",
+      "hp": 8,
+      "score": 70,
+      "turn": 12,
+      "loot": 1,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "进入下一段，生命与遗物保留。"
+    },
+    {
+      "a": "train:3",
+      "level": 2,
+      "pos": 0,
+      "phase": "map",
+      "hp": 8,
+      "score": 70,
+      "turn": 12,
+      "loot": 1,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "只有正式通过的段可以训练。"
+    },
+    {
+      "a": "reset",
+      "level": 1,
+      "pos": 0,
+      "phase": "map",
+      "hp": 12,
+      "score": 0,
+      "turn": 0,
+      "loot": 7,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "选一条矿道，找到黄铜钥匙。"
+    },
+    {
+      "a": "go:1",
+      "level": 1,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 12,
+      "score": 0,
+      "turn": 1,
+      "loot": 7,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "遭遇岩蛛，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "fight",
+      "hp": 10,
+      "score": 0,
+      "turn": 2,
+      "loot": 7,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "挥镐命中，损失 2 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 1,
+      "phase": "loot",
+      "hp": 10,
+      "score": 10,
+      "turn": 3,
+      "loot": 6,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 1,
+      "phase": "map",
+      "hp": 10,
+      "score": 10,
+      "turn": 4,
+      "loot": 6,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "获得磨石。矿道已开放。"
+    },
+    {
+      "a": "go:3",
+      "level": 1,
+      "pos": 3,
+      "phase": "event",
+      "hp": 10,
+      "score": 10,
+      "turn": 5,
+      "loot": 6,
+      "passed": 1,
+      "best": 0,
+      "key": false,
+      "mode": "正式",
+      "msg": "发现黄铜钥匙，按 E 互动。"
+    },
+    {
+      "a": "use",
+      "level": 1,
+      "pos": 3,
+      "phase": "map",
+      "hp": 10,
+      "score": 10,
+      "turn": 6,
+      "loot": 6,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "取得黄铜钥匙。可开两道闸门。"
+    },
+    {
+      "a": "go:5",
+      "level": 1,
+      "pos": 5,
+      "phase": "fight",
+      "hp": 10,
+      "score": 10,
+      "turn": 7,
+      "loot": 6,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "遭遇巡逻卫，清敌前无法离开。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "fight",
+      "hp": 8,
+      "score": 10,
+      "turn": 8,
+      "loot": 6,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "挥镐命中，损失 2 生命。"
+    },
+    {
+      "a": "hit",
+      "level": 1,
+      "pos": 5,
+      "phase": "loot",
+      "hp": 8,
+      "score": 20,
+      "turn": 9,
+      "loot": 1,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "清敌成功。选一件遗物再出发。"
+    },
+    {
+      "a": "pick:0",
+      "level": 1,
+      "pos": 5,
+      "phase": "map",
+      "hp": 8,
+      "score": 20,
+      "turn": 10,
+      "loot": 1,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "获得护甲。矿道已开放。"
+    },
+    {
+      "a": "go:7",
+      "level": 1,
+      "pos": 7,
+      "phase": "exit",
+      "hp": 8,
+      "score": 20,
+      "turn": 11,
+      "loot": 1,
+      "passed": 1,
+      "best": 0,
+      "key": true,
+      "mode": "正式",
+      "msg": "已抵达升降机，请确认行程。"
+    },
+    {
+      "a": "leave",
+      "level": 1,
+      "pos": 7,
+      "phase": "retired",
+      "hp": 8,
+      "score": 70,
+      "turn": 12,
+      "loot": 1,
+      "passed": 1,
+      "best": 70,
+      "key": true,
+      "mode": "正式",
+      "msg": "提前撤出 · 已保留本局积分。"
+    }
+  ],
+  "edges": [
+    {
+      "seed": 7,
+      "mode": "正式",
+      "hp": 12,
+      "atk": 4,
+      "shield": 0,
+      "turn": 6,
+      "score": 10,
+      "loot": 6,
+      "draws": [
+        6
+      ],
+      "bag": [
+        "磨石"
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rooms": [
+        {
+          "kind": "入口",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "岩蛛",
+          "hp": 4,
+          "max": 4,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": false
+        },
+        {
+          "kind": "爆裂巢",
+          "hp": 0,
+          "max": 4,
+          "rage": true,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "黄铜钥匙",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": false
+        },
+        {
+          "kind": "温泉",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "巡逻卫",
+          "hp": 6,
+          "max": 6,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": true
+        },
+        {
+          "kind": "铁甲卫",
+          "hp": 10,
+          "max": 10,
+          "rage": true,
+          "used": false,
+          "seen": false,
+          "locked": true
+        },
+        {
+          "kind": "升降机",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": false
+        }
+      ],
+      "mapState": 3354902573,
+      "level": 1,
+      "pos": 4,
+      "key": false,
+      "phase": "map",
+      "offers": [],
+      "paused": false,
+      "passed": 0,
+      "best": 0,
+      "msg": "温泉恢复至 12 生命。",
+      "firstError": ""
+    },
+    {
+      "seed": 7,
+      "mode": "正式",
+      "hp": 12,
+      "atk": 4,
+      "shield": 0,
+      "turn": 6,
+      "score": 10,
+      "loot": 6,
+      "draws": [
+        6
+      ],
+      "bag": [
+        "磨石"
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rooms": [
+        {
+          "kind": "入口",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "岩蛛",
+          "hp": 4,
+          "max": 4,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": false
+        },
+        {
+          "kind": "爆裂巢",
+          "hp": 0,
+          "max": 4,
+          "rage": true,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "黄铜钥匙",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": false
+        },
+        {
+          "kind": "温泉",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "巡逻卫",
+          "hp": 6,
+          "max": 6,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": true
+        },
+        {
+          "kind": "铁甲卫",
+          "hp": 10,
+          "max": 10,
+          "rage": true,
+          "used": false,
+          "seen": false,
+          "locked": true
+        },
+        {
+          "kind": "升降机",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": false
+        }
+      ],
+      "mapState": 3354902573,
+      "level": 1,
+      "pos": 4,
+      "key": false,
+      "phase": "map",
+      "offers": [],
+      "paused": false,
+      "passed": 0,
+      "best": 0,
+      "msg": "闸门未开：先取黄铜钥匙。",
+      "firstError": ""
+    },
+    {
+      "seed": 7,
+      "mode": "正式",
+      "hp": 12,
+      "atk": 4,
+      "shield": 0,
+      "turn": 7,
+      "score": 10,
+      "loot": 6,
+      "draws": [
+        6
+      ],
+      "bag": [
+        "磨石"
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rooms": [
+        {
+          "kind": "入口",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "岩蛛",
+          "hp": 4,
+          "max": 4,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": false
+        },
+        {
+          "kind": "爆裂巢",
+          "hp": 0,
+          "max": 4,
+          "rage": true,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "黄铜钥匙",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": false,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "温泉",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "巡逻卫",
+          "hp": 6,
+          "max": 6,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": true
+        },
+        {
+          "kind": "铁甲卫",
+          "hp": 10,
+          "max": 10,
+          "rage": true,
+          "used": false,
+          "seen": false,
+          "locked": true
+        },
+        {
+          "kind": "升降机",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": false
+        }
+      ],
+      "mapState": 3354902573,
+      "level": 1,
+      "pos": 3,
+      "key": false,
+      "phase": "event",
+      "offers": [],
+      "paused": false,
+      "passed": 0,
+      "best": 0,
+      "msg": "发现黄铜钥匙，按 E 互动。",
+      "firstError": ""
+    },
+    {
+      "seed": 7,
+      "mode": "正式",
+      "hp": 12,
+      "atk": 4,
+      "shield": 0,
+      "turn": 8,
+      "score": 10,
+      "loot": 6,
+      "draws": [
+        6
+      ],
+      "bag": [
+        "磨石"
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rooms": [
+        {
+          "kind": "入口",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "岩蛛",
+          "hp": 4,
+          "max": 4,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": false
+        },
+        {
+          "kind": "爆裂巢",
+          "hp": 0,
+          "max": 4,
+          "rage": true,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "黄铜钥匙",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "温泉",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "巡逻卫",
+          "hp": 6,
+          "max": 6,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": true
+        },
+        {
+          "kind": "铁甲卫",
+          "hp": 10,
+          "max": 10,
+          "rage": true,
+          "used": false,
+          "seen": false,
+          "locked": true
+        },
+        {
+          "kind": "升降机",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": false
+        }
+      ],
+      "mapState": 3354902573,
+      "level": 1,
+      "pos": 3,
+      "key": true,
+      "phase": "map",
+      "offers": [],
+      "paused": false,
+      "passed": 0,
+      "best": 0,
+      "msg": "取得黄铜钥匙。可开两道闸门。",
+      "firstError": ""
+    },
+    {
+      "seed": 7,
+      "mode": "正式",
+      "hp": 12,
+      "atk": 4,
+      "shield": 0,
+      "turn": 9,
+      "score": 10,
+      "loot": 6,
+      "draws": [
+        6
+      ],
+      "bag": [
+        "磨石"
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "rooms": [
+        {
+          "kind": "入口",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "岩蛛",
+          "hp": 4,
+          "max": 4,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": false
+        },
+        {
+          "kind": "爆裂巢",
+          "hp": 0,
+          "max": 4,
+          "rage": true,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "黄铜钥匙",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "温泉",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": true,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "巡逻卫",
+          "hp": 6,
+          "max": 6,
+          "rage": false,
+          "used": false,
+          "seen": true,
+          "locked": false
+        },
+        {
+          "kind": "铁甲卫",
+          "hp": 10,
+          "max": 10,
+          "rage": true,
+          "used": false,
+          "seen": false,
+          "locked": true
+        },
+        {
+          "kind": "升降机",
+          "hp": 0,
+          "max": 0,
+          "rage": false,
+          "used": false,
+          "seen": false,
+          "locked": false
+        }
+      ],
+      "mapState": 3354902573,
+      "level": 1,
+      "pos": 5,
+      "key": true,
+      "phase": "fight",
+      "offers": [],
+      "paused": false,
+      "passed": 0,
+      "best": 0,
+      "msg": "遭遇巡逻卫，清敌前无法离开。",
+      "firstError": ""
+    }
+  ],
+  "dead": {
+    "seed": 7,
+    "mode": "正式",
+    "hp": 0,
+    "atk": 3,
+    "shield": 0,
+    "turn": 2,
+    "score": 0,
+    "loot": 7,
+    "draws": [],
+    "bag": [],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "rooms": [
+      {
+        "kind": "入口",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "岩蛛",
+        "hp": 4,
+        "max": 4,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "爆裂巢",
+        "hp": 1,
+        "max": 4,
+        "rage": false,
+        "used": false,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "黄铜钥匙",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "温泉",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "巡逻卫",
+        "hp": 6,
+        "max": 6,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "铁甲卫",
+        "hp": 10,
+        "max": 10,
+        "rage": true,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "升降机",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      }
+    ],
+    "mapState": 3354902573,
+    "level": 1,
+    "pos": 2,
+    "key": false,
+    "phase": "dead",
+    "offers": [],
+    "paused": false,
+    "passed": 0,
+    "best": 0,
+    "msg": "阵亡 · 伤害超过剩余生命。重试同图或改走新路线。",
+    "firstError": ""
+  },
+  "base": {
+    "seed": 7,
+    "mode": "正式",
+    "hp": 12,
+    "atk": 3,
+    "shield": 0,
+    "turn": 0,
+    "score": 0,
+    "loot": 7,
+    "draws": [],
+    "bag": [],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "rooms": [
+      {
+        "kind": "入口",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "岩蛛",
+        "hp": 4,
+        "max": 4,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "爆裂巢",
+        "hp": 4,
+        "max": 4,
+        "rage": true,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "黄铜钥匙",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "温泉",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "巡逻卫",
+        "hp": 6,
+        "max": 6,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "铁甲卫",
+        "hp": 10,
+        "max": 10,
+        "rage": true,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "升降机",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      }
+    ],
+    "mapState": 3354902573,
+    "level": 1,
+    "pos": 0,
+    "key": false,
+    "phase": "map",
+    "offers": [],
+    "paused": false,
+    "passed": 0,
+    "best": 0,
+    "msg": "选一条矿道，找到黄铜钥匙。",
+    "firstError": ""
+  },
+  "after": {
+    "seed": 7,
+    "mode": "正式",
+    "hp": 12,
+    "atk": 3,
+    "shield": 0,
+    "turn": 0,
+    "score": 0,
+    "loot": 7,
+    "draws": [],
+    "bag": [],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "rooms": [
+      {
+        "kind": "入口",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "岩蛛",
+        "hp": 4,
+        "max": 4,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "爆裂巢",
+        "hp": 4,
+        "max": 4,
+        "rage": true,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "黄铜钥匙",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "温泉",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "巡逻卫",
+        "hp": 6,
+        "max": 6,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "铁甲卫",
+        "hp": 10,
+        "max": 10,
+        "rage": true,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "升降机",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      }
+    ],
+    "mapState": 3354902573,
+    "level": 1,
+    "pos": 0,
+    "key": false,
+    "phase": "map",
+    "offers": [],
+    "paused": false,
+    "passed": 0,
+    "best": 0,
+    "msg": "选一条矿道，找到黄铜钥匙。",
+    "firstError": ""
+  }
+}

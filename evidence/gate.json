@@ -1,0 +1,717 @@
+[
+  {
+    "seed": 7,
+    "mode": "正式",
+    "hp": 12,
+    "atk": 4,
+    "shield": 0,
+    "turn": 6,
+    "score": 10,
+    "loot": 6,
+    "draws": [
+      6
+    ],
+    "bag": [
+      "磨石"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "rooms": [
+      {
+        "kind": "入口",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "岩蛛",
+        "hp": 4,
+        "max": 4,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "爆裂巢",
+        "hp": 0,
+        "max": 4,
+        "rage": true,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "黄铜钥匙",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "温泉",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "巡逻卫",
+        "hp": 6,
+        "max": 6,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "铁甲卫",
+        "hp": 10,
+        "max": 10,
+        "rage": true,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "升降机",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      }
+    ],
+    "mapState": 3354902573,
+    "level": 1,
+    "pos": 4,
+    "key": false,
+    "phase": "map",
+    "offers": [],
+    "paused": false,
+    "passed": 0,
+    "best": 0,
+    "msg": "温泉恢复至 12 生命。",
+    "firstError": ""
+  },
+  {
+    "seed": 7,
+    "mode": "正式",
+    "hp": 12,
+    "atk": 4,
+    "shield": 0,
+    "turn": 6,
+    "score": 10,
+    "loot": 6,
+    "draws": [
+      6
+    ],
+    "bag": [
+      "磨石"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "rooms": [
+      {
+        "kind": "入口",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "岩蛛",
+        "hp": 4,
+        "max": 4,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "爆裂巢",
+        "hp": 0,
+        "max": 4,
+        "rage": true,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "黄铜钥匙",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "温泉",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "巡逻卫",
+        "hp": 6,
+        "max": 6,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "铁甲卫",
+        "hp": 10,
+        "max": 10,
+        "rage": true,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "升降机",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      }
+    ],
+    "mapState": 3354902573,
+    "level": 1,
+    "pos": 4,
+    "key": false,
+    "phase": "map",
+    "offers": [],
+    "paused": false,
+    "passed": 0,
+    "best": 0,
+    "msg": "闸门未开：先取黄铜钥匙。",
+    "firstError": ""
+  },
+  {
+    "seed": 7,
+    "mode": "正式",
+    "hp": 12,
+    "atk": 4,
+    "shield": 0,
+    "turn": 7,
+    "score": 10,
+    "loot": 6,
+    "draws": [
+      6
+    ],
+    "bag": [
+      "磨石"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "rooms": [
+      {
+        "kind": "入口",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "岩蛛",
+        "hp": 4,
+        "max": 4,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "爆裂巢",
+        "hp": 0,
+        "max": 4,
+        "rage": true,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "黄铜钥匙",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "温泉",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "巡逻卫",
+        "hp": 6,
+        "max": 6,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "铁甲卫",
+        "hp": 10,
+        "max": 10,
+        "rage": true,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "升降机",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      }
+    ],
+    "mapState": 3354902573,
+    "level": 1,
+    "pos": 3,
+    "key": false,
+    "phase": "event",
+    "offers": [],
+    "paused": false,
+    "passed": 0,
+    "best": 0,
+    "msg": "发现黄铜钥匙，按 E 互动。",
+    "firstError": ""
+  },
+  {
+    "seed": 7,
+    "mode": "正式",
+    "hp": 12,
+    "atk": 4,
+    "shield": 0,
+    "turn": 8,
+    "score": 10,
+    "loot": 6,
+    "draws": [
+      6
+    ],
+    "bag": [
+      "磨石"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "rooms": [
+      {
+        "kind": "入口",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "岩蛛",
+        "hp": 4,
+        "max": 4,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "爆裂巢",
+        "hp": 0,
+        "max": 4,
+        "rage": true,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "黄铜钥匙",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "温泉",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "巡逻卫",
+        "hp": 6,
+        "max": 6,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "铁甲卫",
+        "hp": 10,
+        "max": 10,
+        "rage": true,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "升降机",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      }
+    ],
+    "mapState": 3354902573,
+    "level": 1,
+    "pos": 3,
+    "key": true,
+    "phase": "map",
+    "offers": [],
+    "paused": false,
+    "passed": 0,
+    "best": 0,
+    "msg": "取得黄铜钥匙。可开两道闸门。",
+    "firstError": ""
+  },
+  {
+    "seed": 7,
+    "mode": "正式",
+    "hp": 12,
+    "atk": 4,
+    "shield": 0,
+    "turn": 9,
+    "score": 10,
+    "loot": 6,
+    "draws": [
+      6
+    ],
+    "bag": [
+      "磨石"
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "rooms": [
+      {
+        "kind": "入口",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "岩蛛",
+        "hp": 4,
+        "max": 4,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      },
+      {
+        "kind": "爆裂巢",
+        "hp": 0,
+        "max": 4,
+        "rage": true,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "黄铜钥匙",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "温泉",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": true,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "巡逻卫",
+        "hp": 6,
+        "max": 6,
+        "rage": false,
+        "used": false,
+        "seen": true,
+        "locked": false
+      },
+      {
+        "kind": "铁甲卫",
+        "hp": 10,
+        "max": 10,
+        "rage": true,
+        "used": false,
+        "seen": false,
+        "locked": true
+      },
+      {
+        "kind": "升降机",
+        "hp": 0,
+        "max": 0,
+        "rage": false,
+        "used": false,
+        "seen": false,
+        "locked": false
+      }
+    ],
+    "mapState": 3354902573,
+    "level": 1,
+    "pos": 5,
+    "key": true,
+    "phase": "fight",
+    "offers": [],
+    "paused": false,
+    "passed": 0,
+    "best": 0,
+    "msg": "遭遇巡逻卫，清敌前无法离开。",
+    "firstError": ""
+  }
+]
